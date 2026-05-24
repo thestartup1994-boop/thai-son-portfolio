@@ -1,0 +1,6 @@
+{
+  "name": "Thai Son Media",
+  "description": "Premium portfolio website for Commercial F&B and Product Photography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
